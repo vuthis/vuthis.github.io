@@ -94,6 +94,12 @@
     <loc>https://vuthis.github.io/pdf-menu-on-tv.html</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/pdf-tv-projector-handbook.pdf</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/pdf-tv-projector-walkthrough-slides.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/portrait-pdf-on-widescreen-tv.html</loc>
   </url>
   <url>
@@ -110,6 +116,9 @@
   </url>
   <url>
     <loc>https://vuthis.github.io/training-workshop-projector.html</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/tv-projector-walkthrough-editable.pptx</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/vuthis-screen-guides/</loc>
@@ -139,6 +148,9 @@
     <loc>https://vuthis.github.io/walkthrough-announcements-notice-board.iiif.json</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/walkthrough-announcements-notice-board.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/walkthrough-catalog.json</loc>
   </url>
   <url>
@@ -146,6 +158,9 @@
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-clock-world-time-on-tv.iiif.json</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walkthrough-clock-world-time-on-tv.pdf</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-collection.iiif.json</loc>
@@ -157,10 +172,16 @@
     <loc>https://vuthis.github.io/walkthrough-connect-phone-laptop-to-tv.iiif.json</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/walkthrough-connect-phone-laptop-to-tv.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/walkthrough-digital-signage-playlist.html</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-digital-signage-playlist.iiif.json</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walkthrough-digital-signage-playlist.pdf</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-feed.xml</loc>
@@ -172,10 +193,16 @@
     <loc>https://vuthis.github.io/walkthrough-guest-wifi-qr-on-tv.iiif.json</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/walkthrough-guest-wifi-qr-on-tv.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/walkthrough-large-text-on-tv.html</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-large-text-on-tv.iiif.json</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walkthrough-large-text-on-tv.pdf</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-now-serving-tally-counter.html</loc>
@@ -184,10 +211,16 @@
     <loc>https://vuthis.github.io/walkthrough-now-serving-tally-counter.iiif.json</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/walkthrough-now-serving-tally-counter.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/walkthrough-pdf-on-tv-projector.html</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-pdf-on-tv-projector.iiif.json</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walkthrough-pdf-on-tv-projector.pdf</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-photos-slideshow-on-tv.html</loc>
@@ -196,10 +229,16 @@
     <loc>https://vuthis.github.io/walkthrough-photos-slideshow-on-tv.iiif.json</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/walkthrough-photos-slideshow-on-tv.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/walkthrough-powerpoint-slides-on-tv.html</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-powerpoint-slides-on-tv.iiif.json</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walkthrough-powerpoint-slides-on-tv.pdf</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-presentation-timer-on-tv.html</loc>
@@ -208,10 +247,16 @@
     <loc>https://vuthis.github.io/walkthrough-presentation-timer-on-tv.iiif.json</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/walkthrough-presentation-timer-on-tv.pdf</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/walkthrough-website-qr-code-on-tv.html</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-website-qr-code-on-tv.iiif.json</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walkthrough-website-qr-code-on-tv.pdf</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthroughs.md</loc>
