@@ -49,6 +49,9 @@
     <loc>https://vuthis.github.io/event-agenda-on-tv.html</loc>
   </url>
   <url>
+    <loc>https://vuthis.github.io/feed.xml</loc>
+  </url>
+  <url>
     <loc>https://vuthis.github.io/google-slides-on-tv-projector.html</loc>
   </url>
   <url>
@@ -140,6 +143,9 @@
   </url>
   <url>
     <loc>https://vuthis.github.io/vuthis-screen-guides/tv-projector-device-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.github.io/walk-photo-credits.txt</loc>
   </url>
   <url>
     <loc>https://vuthis.github.io/walkthrough-announcements-notice-board.html</loc>
@@ -586,6 +592,15 @@
     <loc>https://vuthis.gitlab.io/rescue.html</loc>
   </url>
   <url>
+    <loc>https://vuthis.gitlab.io/screen-checks.ics</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.gitlab.io/screen-feeds.opml</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.gitlab.io/screen-route-map.svg</loc>
+  </url>
+  <url>
     <loc>https://vuthis.gitlab.io/screen-route.html</loc>
   </url>
   <url>
@@ -673,6 +688,9 @@
     <loc>https://vuthis.pages.dev/event-signage-running-order</loc>
   </url>
   <url>
+    <loc>https://vuthis.pages.dev/feed.xml</loc>
+  </url>
+  <url>
     <loc>https://vuthis.pages.dev/hotel-welcome-screen-templates</loc>
   </url>
   <url>
@@ -698,6 +716,9 @@
   </url>
   <url>
     <loc>https://vuthis.pages.dev/training-room-screen-prompts</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.pages.dev/walk-photo-credits.txt</loc>
   </url>
   <url>
     <loc>https://vuthis.pages.dev/walkthrough-announcements-notice-board</loc>
