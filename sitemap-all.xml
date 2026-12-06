@@ -286,61 +286,13 @@
     <loc>https://vuthis.github.io/youtube-walkthroughs.html</loc>
   </url>
   <url>
-    <loc>https://archive.org/details/pdfs-slides-photos-on-tv-without-hdmi-handbook</loc>
-  </url>
-  <url>
-    <loc>https://bitbucket.org/vuthis/vuthis.bitbucket.io/src/main/</loc>
-  </url>
-  <url>
-    <loc>https://bitbucket.org/vuthis/vuthis.bitbucket.io/src/main/screen-plan.yml</loc>
-  </url>
-  <url>
-    <loc>https://dev.to/vuthis/screen-sharing-without-screen-mirroring-a-phone-controlled-tv-display-built-on-websockets-and-a-qr-7hb</loc>
-  </url>
-  <url>
-    <loc>https://dev.to/vuthis/show-a-pdf-on-the-meeting-room-tv-without-hdmi-or-casting-2l7k</loc>
-  </url>
-  <url>
-    <loc>https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getDisplayMedia</loc>
-  </url>
-  <url>
-    <loc>https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events</loc>
-  </url>
-  <url>
-    <loc>https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit</loc>
-  </url>
-  <url>
-    <loc>https://developers.google.com/cast/docs/overview</loc>
-  </url>
-  <url>
-    <loc>https://flipboard.com/@johnwilson4kdr/pdf-on-tv-or-projector-quick-walkthroughs-3qtui476y</loc>
-  </url>
-  <url>
-    <loc>https://github.com/vuthis/vuthis-screen-guides</loc>
-  </url>
-  <url>
-    <loc>https://github.com/vuthis/vuthis-screen-guides/blob/main/premium-tv-projector-device-guide.md</loc>
-  </url>
-  <url>
-    <loc>https://github.com/vuthis/vuthis.github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.com/zxing/zxing/wiki/Barcode-Contents</loc>
-  </url>
-  <url>
-    <loc>https://gitlab.com/vuthis/vuthis.gitlab.io</loc>
-  </url>
-  <url>
-    <loc>https://help.screencloud.com/en/articles/15428760-how-to-manage-and-schedule-content-in-screencloud</loc>
-  </url>
-  <url>
-    <loc>https://learn.microsoft.com/en-us/windows-hardware/drivers/display/monitor-class-function-driver</loc>
-  </url>
-  <url>
     <loc>https://message-on-tv.pages.dev/</loc>
   </url>
   <url>
     <loc>https://message-on-tv.pages.dev/john-wilson</loc>
+  </url>
+  <url>
+    <loc>https://message-on-tv.pages.dev/llms.txt</loc>
   </url>
   <url>
     <loc>https://message-on-tv.pages.dev/message-on-projector/</loc>
@@ -359,6 +311,9 @@
   </url>
   <url>
     <loc>https://pdf-on-tv.pages.dev/john-wilson</loc>
+  </url>
+  <url>
+    <loc>https://pdf-on-tv.pages.dev/llms.txt</loc>
   </url>
   <url>
     <loc>https://pdf-on-tv.pages.dev/pdf-from-laptop-to-tv/</loc>
@@ -385,19 +340,22 @@
     <loc>https://photos-on-tv.pages.dev/john-wilson</loc>
   </url>
   <url>
+    <loc>https://photos-on-tv.pages.dev/llms.txt</loc>
+  </url>
+  <url>
     <loc>https://photos-on-tv.pages.dev/photo-slideshow-on-tv/</loc>
   </url>
   <url>
     <loc>https://photos-on-tv.pages.dev/site-map</loc>
   </url>
   <url>
-    <loc>https://play.google.com/store/apps/details?hl=en&amp;id=com.samuel.pdfcast</loc>
-  </url>
-  <url>
     <loc>https://qr-code-on-tv.pages.dev/</loc>
   </url>
   <url>
     <loc>https://qr-code-on-tv.pages.dev/john-wilson</loc>
+  </url>
+  <url>
+    <loc>https://qr-code-on-tv.pages.dev/llms.txt</loc>
   </url>
   <url>
     <loc>https://qr-code-on-tv.pages.dev/qr-code-on-tv/</loc>
@@ -410,30 +368,6 @@
   </url>
   <url>
     <loc>https://qr-code-on-tv.pages.dev/wifi-qr-code/</loc>
-  </url>
-  <url>
-    <loc>https://screencloud.com/marketing/google-review-signage-qr-code</loc>
-  </url>
-  <url>
-    <loc>https://speakerdeck.com/vuthis/pdf-tv-projector-phone-walkthrough-deck</loc>
-  </url>
-  <url>
-    <loc>https://support.apple.com/en-us/guide/iphone/iphd29858fd3/ios</loc>
-  </url>
-  <url>
-    <loc>https://support.apple.com/guide/iphone/iphe8bda8762/ios</loc>
-  </url>
-  <url>
-    <loc>https://support.google.com/chromecast/answer/3006709</loc>
-  </url>
-  <url>
-    <loc>https://support.google.com/photos/answer/6295590</loc>
-  </url>
-  <url>
-    <loc>https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows</loc>
-  </url>
-  <url>
-    <loc>https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display</loc>
   </url>
   <url>
     <loc>https://vuthis.bitbucket.io/</loc>
@@ -458,6 +392,9 @@
   </url>
   <url>
     <loc>https://vuthis.bitbucket.io/john-wilson.html</loc>
+  </url>
+  <url>
+    <loc>https://vuthis.bitbucket.io/llms.txt</loc>
   </url>
   <url>
     <loc>https://vuthis.bitbucket.io/message-on-projector.html</loc>
@@ -494,12 +431,6 @@
   </url>
   <url>
     <loc>https://vuthis.bitbucket.io/update-tv-content-remotely.html</loc>
-  </url>
-  <url>
-    <loc>https://vuthis.blogspot.com/2026/10/blog-post_142.html</loc>
-  </url>
-  <url>
-    <loc>https://vuthis.blogspot.com/2026/10/put-powerpoint-on-tv-without-usb-or-laptop.html</loc>
   </url>
   <url>
     <loc>https://vuthis.com/</loc>
@@ -629,12 +560,6 @@
   </url>
   <url>
     <loc>https://vuthis.gitlab.io/workplace.atom.xml</loc>
-  </url>
-  <url>
-    <loc>https://vuthis.hashnode.dev/display-pdf-on-tv-from-phone</loc>
-  </url>
-  <url>
-    <loc>https://vuthis.justblogged.com/connect-phone-projector-without-hdmi</loc>
   </url>
   <url>
     <loc>https://vuthis.pages.dev/</loc>
@@ -839,83 +764,5 @@
   </url>
   <url>
     <loc>https://vuthis.pages.dev/walkthroughs.md</loc>
-  </url>
-  <url>
-    <loc>https://vuthis.substack.com/p/web-page-turns-any-screen-into-a-display</loc>
-  </url>
-  <url>
-    <loc>https://www.developer.amazon.com/docs/device-specs/identify-fire-tv-devices.html</loc>
-  </url>
-  <url>
-    <loc>https://www.directree.io/tool/v-u-this</loc>
-  </url>
-  <url>
-    <loc>https://www.promoteindex.com/p/v-u-this</loc>
-  </url>
-  <url>
-    <loc>https://www.qrcode.com/en/about/version.html</loc>
-  </url>
-  <url>
-    <loc>https://www.qrcode.com/en/howto/code.html/index.html</loc>
-  </url>
-  <url>
-    <loc>https://www.qrcode.com/en/howto/trouble.html</loc>
-  </url>
-  <url>
-    <loc>https://www.saashub.com/v-u-this</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/@v_u_this</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=DW8Qc5D-eTg</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=k1nF7D3XBiE</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=k1nF7D3XBiE&amp;t=14</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=k1nF7D3XBiE&amp;t=30</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=k1nF7D3XBiE&amp;t=40</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=m2V9bptbDIM</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=m2V9bptbDIM&amp;t=15</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=m2V9bptbDIM&amp;t=31</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=m2V9bptbDIM&amp;t=44</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=nf1K61TH8Ac</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=nf1K61TH8Ac&amp;t=14</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=nf1K61TH8Ac&amp;t=30</loc>
-  </url>
-  <url>
-    <loc>https://www.youtube.com/watch?v=nf1K61TH8Ac&amp;t=41</loc>
-  </url>
-  <url>
-    <loc>https://youtu.be/E9bf9LDe3AU</loc>
-  </url>
-  <url>
-    <loc>https://youtu.be/nf1K61TH8Ac</loc>
-  </url>
-  <url>
-    <loc>https://youtu.be/pKFEuSmw_Yk</loc>
-  </url>
-  <url>
-    <loc>https://youtu.be/z_WlDV6p2Nk</loc>
   </url>
 </urlset>
